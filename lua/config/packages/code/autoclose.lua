@@ -1,8 +1,8 @@
 return {
     {
-        src = 'https://github.com/m4xshen/autoclose.nvim',
+        src = 'https://github.com/altermo/ultimate-autopair.nvim',
         config = function()
-            require('autoclose').setup()
+            require('ultimate-autopair').setup {}
         end
-    },
+    }
 }
