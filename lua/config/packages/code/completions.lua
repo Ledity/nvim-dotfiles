@@ -10,6 +10,11 @@ if not is_termux() then
                 local cmp = require 'blink.cmp'
                 cmp.build():pwait()
                 cmp.setup {
+                    completion = {
+                        list = { selection = { preselect = false, }, },
+                        accept = { auto_brackets = { enabled = true, }, },
+                        menu = { auto_show = false, },
+                    },
                     keymap = {
                         preset = 'enter',
                         ['<C-j>'] = { 'select_next', 'fallback_to_mappings' },
