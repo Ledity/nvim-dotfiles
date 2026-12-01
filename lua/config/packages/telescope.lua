@@ -13,23 +13,7 @@ return {
             nmap('<leader>fb', builtin.buffers)
             nmap('<leader>fg', builtin.live_grep)
 
-            require('telescope').setup {
-                defaults = {
-                    mappings = {
-                        i = {
-                            ['<C-n>'] = false,
-                            ['<C-p>'] = false,
-
-                            ['<C-j>'] = {
-                                actions.move_selection_next, type = 'action',
-                            },
-                            ['<C-k>'] = {
-                                actions.move_selection_previous, type = 'action',
-                            },
-                        },
-                    },
-                },
-            }
+            require('telescope').setup {}
         end
     },
     {
